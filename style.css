@@ -159,6 +159,14 @@ nav a:hover::after {
     margin-top: 40px;
 }
 
+.course{
+        transition: 0.5s;
+}
+
+.course:hover{
+    transform: translateY(-10px);
+}
+
 .course-title{
     color: #3e2f25;
     display: flex;
